@@ -1,0 +1,41 @@
+# --- Frontend (Vite/React) ---
+/Frontend/node_modules
+/Frontend/dist
+/Frontend/.next
+/Frontend/out
+/Frontend/build
+/Frontend/.env
+/Frontend/.env.local
+/Frontend/.env.development.local
+/Frontend/.env.test.local
+/Frontend/.env.production.local
+/Frontend/npm-debug.log*
+/Frontend/yarn-debug.log*
+/Frontend/yarn-error.log*
+
+# --- Backend (FastAPI/Python) ---
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+/backend/.venv
+/backend/venv
+/backend/ENV
+/backend/env/
+/backend/build/
+/backend/dist/
+/backend/local_settings.py
+/backend/.env
+/backend/.pytest_cache/
+/backend/uploads/
+
+# --- System & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+.gemini/
